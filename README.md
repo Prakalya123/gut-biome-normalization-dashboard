@@ -28,9 +28,6 @@ Images/
 - Jupyter Notebook
 - Microsoft Excel
 
-## Dashboard Preview
-
-![Dashboard](Images/dashboard.png)
 
 ## Features
 
